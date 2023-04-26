@@ -28,3 +28,4 @@ Should an attempt fail (Did not pass Legality Check), the original PK9 file is s
 * Maintains form for Dunsparce (2/3 Segment) & Tandemaus (Family of 3/4) for eggs or wild encounters
 * Allows Raid mons (7 Star raids) to OT change
 * Prevents certain OT names from being OT swapped
+* Whitelisting of users for Favoritism (Allows users that are whitelisted to have no cooldown regardless of cooldown set)
