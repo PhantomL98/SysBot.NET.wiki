@@ -21,3 +21,4 @@ Should an attempt fail (Did not pass Legality Check), the original PA8 file is s
 
 * If the user was not on trade cooldown and the trade did not fully complete, their cooldown will not be set
 * If the user is on trade cooldown and attempts to connect during it, their cooldown timer will reset back to 0 out of whatever it's meant to be (Essentially soft-ban them from connecting till cooldown is fully up from the last connection)
+* Whitelisting of users for Favoritism (Allows users that are whitelisted to have no cooldown regardless of cooldown set)
