@@ -1,6 +1,5 @@
 ## Scarlet & Violet OT Capabilities
 
-Code was referenced from genning feature on [Sinthrill](https://github.com/Sinthrill/SysSwapBot.NET) and given additional features.
 This OT code is currently tailored for [SphealBot](https://github.com/ElySkye/SphealBot.NET) and must be changed on your own to suit your own needs.
 
 When a pokemon can be OT swapped, the following will be changed:
